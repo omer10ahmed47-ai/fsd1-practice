@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+
+}
+div{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    border: 2px solid #000;
+
+}
+#container{
+    width: 500px;
+    height: 200px;
+    border: #000;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+#item1{
+    background-color: blanchedalmond;
+    align-items: flex-end;
+
+}
+#item2{
+    background-color: chocolate;
+}
+#item3{
+    background-color: antiquewhite;
+}
+#item4{
+    background-color: darkkhaki;
+}

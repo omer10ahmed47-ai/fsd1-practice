@@ -1,0 +1,16 @@
+div{
+    height: 200px;
+    width: 100px;
+    background-color: burlywood;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transform: rotate(45deg);
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+div:hover{
+    background-color: blue;
+    transform: scaleX(0.5);
+    transform: skew(45deg);
+}

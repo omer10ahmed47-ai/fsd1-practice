@@ -1,0 +1,14 @@
+#outer{
+    background-color: navy;
+    width: 400px;
+    font-size: 2rem;
+}
+#inner{
+    background-color: bisque; 
+    width: 50%;
+    font-size: 2em;
+}
+body{
+    font-size:10px;
+    
+}

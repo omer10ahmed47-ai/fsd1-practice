@@ -1,0 +1,27 @@
+div{
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    background-color: burlywood;
+    border: 2px solid #000;
+    border-top: 10px solid #ccc;
+    border-radius: 50%;
+    animation: div_animation;
+    animation-duration: 500ms;
+    animation-timing-function: ease-in;
+    animation-delay: 500ms;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+
+
+}
+keyframes div_animation{
+    from{
+        background-color: burlywood;
+        transform: rotate(45deg);
+    }
+    to{ 
+        background-color: blue;
+        transform: rotate(360deg);
+    }
+}

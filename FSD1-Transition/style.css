@@ -1,0 +1,18 @@
+div{
+    background-color: yellow;
+    height: 100px;
+    width: 200px;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    transition-property: all;
+    transition-duration: 5s;
+    transition-timing-function: ease-in;
+   
+}
+div:hover{
+    background-color:blue;
+    transform:scale(0.5,2);
+    transform:translate(100px);
+    transform:skew(90deg);
+}

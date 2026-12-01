@@ -1,0 +1,46 @@
+button{
+    background-color: Orange;
+}
+main{
+    height: 1000px;
+    width: 1000px;
+    background-color:beige;
+    font-size: 3em;
+}
+div{
+    height: 20vh;
+    width: 50vw;
+    color: navy;
+    background-color: burlywood;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    
+    padding: 40px;
+    text-align: center;
+    margin: 10px;
+    font-size: 2em;
+}
+nav{
+    background-color: #0f1111;
+    height: 45px;
+    font-size: 15px;   
+}
+a{
+     margin-right: 150px;
+     text-decoration: none; 
+}
+#logo{
+    color: white;
+}
+.nav-link{
+    color: white;
+   
+}
+a{
+    margin:50px;
+}
+footer{
+    background-color:black;
+    color: white;
+}
